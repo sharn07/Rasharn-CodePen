@@ -1,0 +1,29 @@
+body {
+  font-family: system-ui;
+  background: #f06d06;
+  color: white;
+
+}
+
+.plantain-scale {
+  display: block;
+  margin: auto;
+  width: 40%;
+}
+
+h1 {
+  text-align: center
+  
+}
+h2 {
+  font-size: 40px;
+  color: pink;
+}
+
+p {
+  font-size: 20px;
+}
+
+ul {
+  font-size: 20px;
+}
